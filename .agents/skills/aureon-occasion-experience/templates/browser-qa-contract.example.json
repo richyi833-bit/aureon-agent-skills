@@ -1,0 +1,20 @@
+{
+  "viewports": [320, 390, 430],
+  "no_js_long_page": true,
+  "scenes": [
+    {
+      "name": "cover",
+      "critical": ["[data-test='hero-title']", "[data-test='start-button']"]
+    },
+    {
+      "name": "invitation",
+      "clicks": ["[data-test='start-button']", "[data-test='skip-to-invite']"],
+      "critical": ["[data-scene='invite'] [data-test='invite-title']"]
+    },
+    {
+      "name": "keepsake",
+      "clicks": ["[data-test='open-card']"],
+      "critical": ["[data-test='final-card']"]
+    }
+  ]
+}
