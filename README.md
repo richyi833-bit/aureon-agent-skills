@@ -30,11 +30,11 @@ For runtime QA, install Python Playwright and Chromium, prepare the site and ada
 ## Evidence
 
 - Structure validation and static negative-case self-test run successfully in this candidate's preparation environment.
-- The original internal repository recorded a successful CI run for V1.2, including validation and static QA checks. This new public candidate has not itself run GitHub Actions yet.
+- The original internal repository recorded a successful CI run for V1.2, including validation and static QA checks. The public repository's [first GitHub Actions run](https://github.com/richyi833-bit/aureon-agent-skills/actions/runs/52507645105) also passed both structure validation and the static negative-case self-test.
 - Candidate evidence is not real-device certification. Report unavailable runtime/device checks as UNTESTED or BLOCKED.
 
 The [anonymized case study](.agents/skills/aureon-occasion-experience/portfolio/anonymized-case-study.md) describes a mobile media reliability problem and the workflow learned from it without distributing the original website or personal media.
 
 ## Disclosure boundaries
 
-No private photographs, letters, audio assets, actual customer data, paid-user metrics, or unsupported ROI claims are bundled. The standalone candidate uses one canonical skill directory; the internal duplicate layout is not included. Code licensing is pending owner approval.
+No private photographs, letters, audio assets, actual customer data, paid-user metrics, or unsupported ROI claims are bundled. The standalone repository uses one canonical skill directory; the internal duplicate layout is not included. No open-source license has been granted.
